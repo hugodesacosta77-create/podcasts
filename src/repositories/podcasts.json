@@ -1,0 +1,74 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": [
+      "saúde",
+      "esporte",
+      "bodybuilder"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": [
+      "esporte",
+      "corrida"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": [
+      "esporte",
+      "programação"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": [
+      "humor"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "NEYMAR JR - Flow #200",
+    "videoId": "abcd1234",
+    "categories": [
+      "esporte",
+      "futebol"
+    ]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "SERGIO SACANI - Ciência Sem Fim",
+    "videoId": "efgh5678",
+    "categories": [
+      "ciência",
+      "tecnologia"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "ANITTA - Vênus #150",
+    "videoId": "ijkl9012",
+    "categories": [
+      "música",
+      "entretenimento"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "ELON MUSK (debate) - Flow #500",
+    "videoId": "mnop3456",
+    "categories": [
+      "tecnologia",
+      "inovação"
+    ]
+  }
+]
